@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.utilitynest.galaxyviewer"
     compileSdk = 35
+    ndkVersion = "27.2.12479018"
 
     defaultConfig {
         applicationId = "com.utilitynest.galaxyviewer"
